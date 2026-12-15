@@ -6,7 +6,7 @@ date: 2026-12-15 00:01:21 +0530
 
 > more humans have killed each other than have written string quartets
 
-to essay and string out words is nice. probably have to, more.
+to essay and **_string_** out words is nice. probably have to, more.
 
 to spend time in thought and comprehension is always fun. thank you 12 days of advent of code for spoiling me. learnt a bunch of cool stuffs, methods and optimizations. might write up on those soon actually - approaching constraint-based linear equations, constraint propogation, sweep lines and FP.
 
