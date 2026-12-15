@@ -7,6 +7,8 @@ title: waow page
 
 cs undergrad: everything it encompasses with a tinge of existential dread. and the regular kind too.
 
+FP -- first principles, and functional programming. both are cool. functional programming from first principles?
+
 [blogs]({{ site.baseurl }}/blog). and silly [ramblings]({{ site.baseurl }}/ramblings).
 
 ### ---
