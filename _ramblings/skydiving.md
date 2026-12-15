@@ -36,6 +36,6 @@ that, muddled up with the dot-com era capitalism, somehow turns extra-terrestria
 
 the world has >8 billion people. you probably know ~630 million of them.
 
-anyway, if you would be either smart or cool, what would you be?
+anyway, if you could be either smart or cool, what would you be?
 
 <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/5X7PWNZCSEOAODh8yNYbG0?utm_source=generator&theme=0&si=56c120d1b6a2488a" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
