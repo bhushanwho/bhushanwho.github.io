@@ -4,7 +4,7 @@ title: "fade into noise"
 date: 2026-12-18 00:01:21 +0530
 ---
 
-i realize this is more or less a twitter account. except only me, only my board. my thoughts, a board selfish enough to not include OR facilitate mindless scrolling through the groupthink cluster thought
+**_i, realize.._** that this is more or less a twitter account. except only me, only my board. my thoughts, a board selfish enough to not include OR facilitate mindless scrolling through the groupthink cluster thought
 
 narcissistic? no, lazy probably. i think isolated, uni-directional is more fitting.
 
