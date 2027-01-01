@@ -11,7 +11,7 @@ FP -- first principles, and functional programming. both are cool. wait till you
 
 [blogs]({{ site.baseurl }}/blog). and silly [ramblings]({{ site.baseurl }}/ramblings).
 
-### ---
+### --- --- ---
 
 <a href="https://github.com/bhushanwho" target="_blank">
   <i class="fab fa-github"></i>
